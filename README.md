@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I'm Youoshin
+✨ 工业智能专业大一学生｜嵌入式开发爱好者 ✨
 
-<!--
-**youoshin0614/youoshin0614** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 日常：写代码 · 焊板子 · 调单片机 · 看番
+⚙️ 方向：嵌入式 / 硬件编程 / 工业控制
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ 正在使用的技术栈
+- 语言：C / Python
+- 硬件：STM32
+- 工具：Keil5 • VSCode • Git • Clion
+
+---
+
+## 📈 学习进度
+- 🔘 夯实 C 语言与单片机基础
+- 🔘 机械狗/机械臂/ROS2学习中
+- 🔘 平时会做点小项目
+
+---
+
+## 💬 关于我
+- 喜欢干净规范的代码风格
+- 做事认真，喜欢总结与复盘
+- 技术 + 二次元 双修选手
+- 欢迎一起交流嵌入式、硬件、学习日常～
+
+---
+
+## 📫 联系方式
+- Email：youoshinsan@gmail.com
+
+Thanks for stopping by! 🌟
