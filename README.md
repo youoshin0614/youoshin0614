@@ -2,9 +2,9 @@
 
 # Hi, I'm Youoshin 👋
 
-**工业智能专业学生 · 嵌入式开发、机器人与扫描逆向爱好者**
+**工业智能专业学生 · 嵌入式开发、机器人爱好者**
 
-用代码连接真实世界，把想法做成能运行的系统。
+
 
 [![Website](https://img.shields.io/badge/Website-youoshin.top-0A66C2?style=flat-square&logo=safari&logoColor=white)](https://www.youoshin.top)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:youoshinsan@gmail.com)
